@@ -8,3 +8,4 @@ else:
     y=int(y/2)
 res = x*y
 print(res)
+print(res)
